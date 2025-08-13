@@ -1,0 +1,557 @@
+{
+  "summary": {
+    "total_added": 0,
+    "total_modified": 1,
+    "total_deleted": 0,
+    "total_unchanged": 50,
+    "change_percentage": 0.0
+  },
+  "added_rows": [],
+  "modified_rows": [
+    {
+      "row_index": 50,
+      "current": {
+        "Unnamed: 0": NaN,
+        "Unnamed: 1": "Engineering",
+        "Unnamed: 2": "Prototype Testing",
+        "Unnamed: 3": "Tom",
+        "Unnamed: 4": "2024-02-23T00:00:00",
+        "Unnamed: 5": 27,
+        "Unnamed: 6": "2024-03-21T00:00:00",
+        "Unnamed: 7": 1
+      },
+      "previous": {
+        "Unnamed: 0": NaN,
+        "Unnamed: 1": "Engineering",
+        "Unnamed: 2": "Prototype Testing",
+        "Unnamed: 3": "Tom",
+        "Unnamed: 4": "2024-02-23T00:00:00",
+        "Unnamed: 5": 27,
+        "Unnamed: 6": "2024-03-21T00:00:00",
+        "Unnamed: 7": 0
+      },
+      "changed_fields": [
+        {
+          "field": "Unnamed: 7",
+          "current_value": 1,
+          "previous_value": 0
+        }
+      ]
+    }
+  ],
+  "deleted_rows": [],
+  "unchanged_rows": [
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Excel Sample Data",
+      "Unnamed: 2": NaN,
+      "Unnamed: 3": NaN,
+      "Unnamed: 4": NaN,
+      "Unnamed: 5": NaN,
+      "Unnamed: 6": NaN,
+      "Unnamed: 7": NaN
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": NaN,
+      "Unnamed: 2": NaN,
+      "Unnamed: 3": NaN,
+      "Unnamed: 4": NaN,
+      "Unnamed: 5": NaN,
+      "Unnamed: 6": NaN,
+      "Unnamed: 7": NaN
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Project Management Data",
+      "Unnamed: 2": NaN,
+      "Unnamed: 3": NaN,
+      "Unnamed: 4": NaN,
+      "Unnamed: 5": NaN,
+      "Unnamed: 6": NaN,
+      "Unnamed: 7": NaN
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": NaN,
+      "Unnamed: 2": NaN,
+      "Unnamed: 3": NaN,
+      "Unnamed: 4": NaN,
+      "Unnamed: 5": NaN,
+      "Unnamed: 6": NaN,
+      "Unnamed: 7": NaN
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Project Name",
+      "Unnamed: 2": "Task Name",
+      "Unnamed: 3": "Assigned to",
+      "Unnamed: 4": "Start Date",
+      "Unnamed: 5": "Days Required",
+      "Unnamed: 6": "End Date",
+      "Unnamed: 7": "Progress"
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Marketing",
+      "Unnamed: 2": "Market Research",
+      "Unnamed: 3": "Alice",
+      "Unnamed: 4": "2024-01-01T00:00:00",
+      "Unnamed: 5": 13,
+      "Unnamed: 6": "2024-01-14T00:00:00",
+      "Unnamed: 7": 0.78
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Marketing",
+      "Unnamed: 2": "Content Creation",
+      "Unnamed: 3": "Bob",
+      "Unnamed: 4": "2024-01-14T00:00:00",
+      "Unnamed: 5": 14,
+      "Unnamed: 6": "2024-01-28T00:00:00",
+      "Unnamed: 7": 1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Marketing",
+      "Unnamed: 2": "Social Media Planning",
+      "Unnamed: 3": "Charlie",
+      "Unnamed: 4": "2024-01-28T00:00:00",
+      "Unnamed: 5": 22,
+      "Unnamed: 6": "2024-02-19T00:00:00",
+      "Unnamed: 7": 0.45
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Marketing",
+      "Unnamed: 2": "Campaign Analysis",
+      "Unnamed: 3": "Daisy",
+      "Unnamed: 4": "2024-02-18T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-03-14T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Product Dev",
+      "Unnamed: 2": "Prototype Development",
+      "Unnamed: 3": "Ethan",
+      "Unnamed: 4": "2024-01-02T00:00:00",
+      "Unnamed: 5": 18,
+      "Unnamed: 6": "2024-01-20T00:00:00",
+      "Unnamed: 7": 1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Product Dev",
+      "Unnamed: 2": "Quality Assurance",
+      "Unnamed: 3": "Fiona",
+      "Unnamed: 4": "2024-01-20T00:00:00",
+      "Unnamed: 5": 10,
+      "Unnamed: 6": "2024-01-30T00:00:00",
+      "Unnamed: 7": 0.78
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Product Dev",
+      "Unnamed: 2": "User Interface Design",
+      "Unnamed: 3": "Gabriel",
+      "Unnamed: 4": "2024-02-04T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-02-29T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Customer Svc",
+      "Unnamed: 2": "Service Improvement",
+      "Unnamed: 3": "Hannah",
+      "Unnamed: 4": "2024-02-01T00:00:00",
+      "Unnamed: 5": 22,
+      "Unnamed: 6": "2024-02-23T00:00:00",
+      "Unnamed: 7": 1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Customer Svc",
+      "Unnamed: 2": "Ticket Resolution",
+      "Unnamed: 3": "Ian",
+      "Unnamed: 4": "2024-02-24T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-03-20T00:00:00",
+      "Unnamed: 7": 1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Customer Svc",
+      "Unnamed: 2": "Customer Feedback",
+      "Unnamed: 3": "Julia",
+      "Unnamed: 4": "2024-03-21T00:00:00",
+      "Unnamed: 5": 30,
+      "Unnamed: 6": "2024-04-20T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Financial",
+      "Unnamed: 2": "Budget Analysis",
+      "Unnamed: 3": "Kevin",
+      "Unnamed: 4": "2024-02-02T00:00:00",
+      "Unnamed: 5": 22,
+      "Unnamed: 6": "2024-02-24T00:00:00",
+      "Unnamed: 7": 0.1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Financial",
+      "Unnamed: 2": "Financial Reporting",
+      "Unnamed: 3": "Mark",
+      "Unnamed: 4": "2024-02-13T00:00:00",
+      "Unnamed: 5": 21,
+      "Unnamed: 6": "2024-02-09T00:00:00",
+      "Unnamed: 7": 0.78
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Financial",
+      "Unnamed: 2": "Investment Planning",
+      "Unnamed: 3": "Mark",
+      "Unnamed: 4": "2024-03-19T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-04-13T00:00:00",
+      "Unnamed: 7": 1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Research",
+      "Unnamed: 2": "Market Trends Analysis",
+      "Unnamed: 3": "Nathan",
+      "Unnamed: 4": "2024-01-02T00:00:00",
+      "Unnamed: 5": 23,
+      "Unnamed: 6": "2024-01-25T00:00:00",
+      "Unnamed: 7": 0.5
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Research",
+      "Unnamed: 2": "Data Collection",
+      "Unnamed: 3": "Olivia",
+      "Unnamed: 4": "2024-01-26T00:00:00",
+      "Unnamed: 5": 32,
+      "Unnamed: 6": "2024-02-27T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Research",
+      "Unnamed: 2": "Research Paper Writing",
+      "Unnamed: 3": "Peter",
+      "Unnamed: 4": "2024-02-28T00:00:00",
+      "Unnamed: 5": 27,
+      "Unnamed: 6": "2024-03-26T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Development",
+      "Unnamed: 2": "Software Development",
+      "Unnamed: 3": "Quinn",
+      "Unnamed: 4": "2024-01-02T00:00:00",
+      "Unnamed: 5": 36,
+      "Unnamed: 6": "2024-02-07T00:00:00",
+      "Unnamed: 7": 1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Development",
+      "Unnamed: 2": "Feature Enhancement",
+      "Unnamed: 3": "Rachel",
+      "Unnamed: 4": "2024-02-08T00:00:00",
+      "Unnamed: 5": 34,
+      "Unnamed: 6": "2024-03-13T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Development",
+      "Unnamed: 2": "Code Review",
+      "Unnamed: 3": "Sam",
+      "Unnamed: 4": "2024-03-14T00:00:00",
+      "Unnamed: 5": 30,
+      "Unnamed: 6": "2024-04-13T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Production",
+      "Unnamed: 2": "Manufacturing",
+      "Unnamed: 3": "Tim",
+      "Unnamed: 4": "2024-01-03T00:00:00",
+      "Unnamed: 5": 47,
+      "Unnamed: 6": "2024-02-19T00:00:00",
+      "Unnamed: 7": 0.3
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Production",
+      "Unnamed: 2": "Quality Control",
+      "Unnamed: 3": "Ursula",
+      "Unnamed: 4": "2024-02-17T00:00:00",
+      "Unnamed: 5": 27,
+      "Unnamed: 6": "2024-03-15T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Production",
+      "Unnamed: 2": "Packaging Design",
+      "Unnamed: 3": "Victor",
+      "Unnamed: 4": "2024-03-14T00:00:00",
+      "Unnamed: 5": 22,
+      "Unnamed: 6": "2024-04-05T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Sales",
+      "Unnamed: 2": "Lead Generation",
+      "Unnamed: 3": "Wendy",
+      "Unnamed: 4": "2024-01-03T00:00:00",
+      "Unnamed: 5": 60,
+      "Unnamed: 6": "2024-03-03T00:00:00",
+      "Unnamed: 7": 0.7
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Sales",
+      "Unnamed: 2": "Client Meetings",
+      "Unnamed: 3": "Xavier",
+      "Unnamed: 4": "2024-01-06T00:00:00",
+      "Unnamed: 5": 20,
+      "Unnamed: 6": "2024-01-26T00:00:00",
+      "Unnamed: 7": 0.78
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Sales",
+      "Unnamed: 2": "Contract Negotiation",
+      "Unnamed: 3": "Yvette",
+      "Unnamed: 4": "2024-02-03T00:00:00",
+      "Unnamed: 5": 35,
+      "Unnamed: 6": "2024-03-09T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Support",
+      "Unnamed: 2": "Technical Support",
+      "Unnamed: 3": "Zoe",
+      "Unnamed: 4": "2024-01-01T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-01-26T00:00:00",
+      "Unnamed: 7": 1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Support",
+      "Unnamed: 2": "Bug Fixes",
+      "Unnamed: 3": "Aaron",
+      "Unnamed: 4": "2024-01-27T00:00:00",
+      "Unnamed: 5": 31,
+      "Unnamed: 6": "2024-02-27T00:00:00",
+      "Unnamed: 7": 1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Support",
+      "Unnamed: 2": "Software Updates",
+      "Unnamed: 3": "Bella",
+      "Unnamed: 4": "2024-03-02T00:00:00",
+      "Unnamed: 5": 22,
+      "Unnamed: 6": "2024-03-24T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Operations",
+      "Unnamed: 2": "Process Optimization",
+      "Unnamed: 3": "Calvin",
+      "Unnamed: 4": "2024-01-03T00:00:00",
+      "Unnamed: 5": 30,
+      "Unnamed: 6": "2024-02-02T00:00:00",
+      "Unnamed: 7": 0.4
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Operations",
+      "Unnamed: 2": "Inventory Management",
+      "Unnamed: 3": "Diane",
+      "Unnamed: 4": "2024-02-03T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-02-28T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Operations",
+      "Unnamed: 2": "Facility Maintenance",
+      "Unnamed: 3": "Edward",
+      "Unnamed: 4": "2024-02-29T00:00:00",
+      "Unnamed: 5": 20,
+      "Unnamed: 6": "2024-03-20T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Consulting",
+      "Unnamed: 2": "Strategic Planning",
+      "Unnamed: 3": "Fiona",
+      "Unnamed: 4": "2024-01-02T00:00:00",
+      "Unnamed: 5": 35,
+      "Unnamed: 6": "2024-02-06T00:00:00",
+      "Unnamed: 7": 0.6
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Consulting",
+      "Unnamed: 2": "Market Expansion",
+      "Unnamed: 3": "Gary",
+      "Unnamed: 4": "2024-02-02T00:00:00",
+      "Unnamed: 5": 32,
+      "Unnamed: 6": "2024-03-05T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Consulting",
+      "Unnamed: 2": "Client Advisory",
+      "Unnamed: 3": "Helen",
+      "Unnamed: 4": "2024-03-06T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-03-31T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Training",
+      "Unnamed: 2": "Employee Training",
+      "Unnamed: 3": "Isaac",
+      "Unnamed: 4": "2024-01-04T00:00:00",
+      "Unnamed: 5": 27,
+      "Unnamed: 6": "2024-01-31T00:00:00",
+      "Unnamed: 7": 0.8
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Training",
+      "Unnamed: 2": "Certification Programs",
+      "Unnamed: 3": "Jane",
+      "Unnamed: 4": "2024-01-28T00:00:00",
+      "Unnamed: 5": 30,
+      "Unnamed: 6": "2024-02-27T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Training",
+      "Unnamed: 2": "Skill Development",
+      "Unnamed: 3": "Kyle",
+      "Unnamed: 4": "2024-02-28T00:00:00",
+      "Unnamed: 5": 22,
+      "Unnamed: 6": "2024-03-21T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Events",
+      "Unnamed: 2": "Event Planning",
+      "Unnamed: 3": "Laura",
+      "Unnamed: 4": "2024-01-03T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-01-28T00:00:00",
+      "Unnamed: 7": 0.3
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Events",
+      "Unnamed: 2": "Conference Management",
+      "Unnamed: 3": "Mike",
+      "Unnamed: 4": "2024-02-03T00:00:00",
+      "Unnamed: 5": 20,
+      "Unnamed: 6": "2024-02-23T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Events",
+      "Unnamed: 2": "Sponsorship Coordinatio",
+      "Unnamed: 3": "n Nancy",
+      "Unnamed: 4": "2024-02-24T00:00:00",
+      "Unnamed: 5": 35,
+      "Unnamed: 6": "2024-03-30T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Logistics",
+      "Unnamed: 2": "Supply Chain Management",
+      "Unnamed: 3": "Oscar",
+      "Unnamed: 4": "2024-01-03T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-01-28T00:00:00",
+      "Unnamed: 7": 0.5
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Logistics",
+      "Unnamed: 2": "Transportation Planning",
+      "Unnamed: 3": "Patricia",
+      "Unnamed: 4": "2024-01-29T00:00:00",
+      "Unnamed: 5": 30,
+      "Unnamed: 6": "2024-02-28T00:00:00",
+      "Unnamed: 7": 1
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Logistics",
+      "Unnamed: 2": "Inventory Optimization",
+      "Unnamed: 3": "Quentin",
+      "Unnamed: 4": "2024-03-29T00:00:00",
+      "Unnamed: 5": 20,
+      "Unnamed: 6": "2024-04-18T00:00:00",
+      "Unnamed: 7": 0
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Engineering",
+      "Unnamed: 2": "Product Design",
+      "Unnamed: 3": "Rachel",
+      "Unnamed: 4": "2024-01-02T00:00:00",
+      "Unnamed: 5": 25,
+      "Unnamed: 6": "2024-01-27T00:00:00",
+      "Unnamed: 7": 0.2
+    },
+    {
+      "Unnamed: 0": NaN,
+      "Unnamed: 1": "Engineering",
+      "Unnamed: 2": "System Integration",
+      "Unnamed: 3": "Sam",
+      "Unnamed: 4": "2024-02-02T00:00:00",
+      "Unnamed: 5": 22,
+      "Unnamed: 6": "2024-02-24T00:00:00",
+      "Unnamed: 7": 0
+    }
+  ],
+  "metadata": {
+    "current_shape": [
+      51,
+      8
+    ],
+    "previous_shape": [
+      51,
+      8
+    ],
+    "comparison_method": "index_based"
+  },
+  "file_name": "Project-Management-Sample-Data.xlsx"
+}

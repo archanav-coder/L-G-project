@@ -1,0 +1,12 @@
+2025-08-11 00:14:05,868 - __main__ - INFO - Initializing Excel Change Detection System
+2025-08-11 00:14:05,870 - src.agents.base_agent - INFO - Agent initialized: Excel Monitor Agent (ID: excel_monitor_001)
+2025-08-11 00:14:05,872 - src.core.excel_processor - INFO - Excel processor initialized
+2025-08-11 00:14:05,872 - src.core.change_detector - INFO - Change detector initialized
+2025-08-11 00:14:05,879 - src.core.storage_manager - INFO - Storage manager initialized with base path: data
+2025-08-11 00:14:05,881 - src.agents.excel_monitor_agent - INFO - Excel Monitor Agent initialized
+2025-08-11 00:14:05,883 - src.agents.base_agent - INFO - Agent initialized: Change Analyzer Agent (ID: change_analyzer_001)
+2025-08-11 00:14:05,885 - src.llm.google_llm_client - INFO - Google LLM client initialized
+2025-08-11 00:14:05,886 - src.agents.change_analyzer_agent - INFO - Change Analyzer Agent initialized
+2025-08-11 00:14:05,888 - src.core.storage_manager - INFO - Storage manager initialized with base path: data
+2025-08-11 00:14:05,888 - __main__ - INFO - Excel Change Detection System initialized successfully
+2025-08-11 00:14:05,889 - __main__ - INFO - Starting Excel Change Detection System

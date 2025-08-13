@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "total_added": 1,
+    "total_modified": 0,
+    "total_deleted": 0,
+    "total_unchanged": 5,
+    "change_percentage": 0.0
+  },
+  "added_rows": [
+    {
+      "Section": 7,
+      "Name": "ff",
+      "Marks": 90,
+      "row_index": 5
+    }
+  ],
+  "modified_rows": [],
+  "deleted_rows": [],
+  "unchanged_rows": [
+    {
+      "Section": 1,
+      "Name": "dddd",
+      "Marks": 20
+    },
+    {
+      "Section": 2,
+      "Name": "ss",
+      "Marks": 30
+    },
+    {
+      "Section": 3,
+      "Name": "Siu",
+      "Marks": 40
+    },
+    {
+      "Section": 4,
+      "Name": "ee",
+      "Marks": 50
+    },
+    {
+      "Section": 6,
+      "Name": "Archu",
+      "Marks": 60
+    }
+  ],
+  "metadata": {
+    "current_shape": [
+      6,
+      3
+    ],
+    "previous_shape": [
+      5,
+      3
+    ],
+    "comparison_method": "index_based"
+  },
+  "file_name": "Book1.xlsx"
+}

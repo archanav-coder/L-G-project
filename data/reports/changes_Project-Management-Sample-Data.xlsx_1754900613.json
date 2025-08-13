@@ -1,0 +1,498 @@
+{
+  "summary": {
+    "total_added": 1,
+    "total_modified": 0,
+    "total_deleted": 0,
+    "total_unchanged": 46,
+    "change_percentage": 0.0
+  },
+  "added_rows": [
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Events",
+      "Task Name": "Development",
+      "Assigned to": "Sam",
+      "Start Date": "2024-09-12T00:00:00",
+      "Days Required": 22,
+      "End Date": "2024-10-23T00:00:00",
+      "Progress": 0.34,
+      "row_index": 46
+    }
+  ],
+  "modified_rows": [],
+  "deleted_rows": [],
+  "unchanged_rows": [
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Marketing",
+      "Task Name": "Market Research",
+      "Assigned to": "Alice",
+      "Start Date": "2024-01-01T00:00:00",
+      "Days Required": 13,
+      "End Date": "2024-01-14T00:00:00",
+      "Progress": 0.78
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Marketing",
+      "Task Name": "Content Creation",
+      "Assigned to": "Bob",
+      "Start Date": "2024-01-14T00:00:00",
+      "Days Required": 14,
+      "End Date": "2024-01-28T00:00:00",
+      "Progress": 1.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Marketing",
+      "Task Name": "Social Media Planning",
+      "Assigned to": "Charlie",
+      "Start Date": "2024-01-28T00:00:00",
+      "Days Required": 22,
+      "End Date": "2024-02-19T00:00:00",
+      "Progress": 0.45
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Marketing",
+      "Task Name": "Campaign Analysis",
+      "Assigned to": "Daisy",
+      "Start Date": "2024-02-18T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-03-14T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Product Dev",
+      "Task Name": "Prototype Development",
+      "Assigned to": "Ethan",
+      "Start Date": "2024-01-02T00:00:00",
+      "Days Required": 18,
+      "End Date": "2024-01-20T00:00:00",
+      "Progress": 1.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Product Dev",
+      "Task Name": "Quality Assurance",
+      "Assigned to": "Fiona",
+      "Start Date": "2024-01-20T00:00:00",
+      "Days Required": 10,
+      "End Date": "2024-01-30T00:00:00",
+      "Progress": 0.78
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Product Dev",
+      "Task Name": "User Interface Design",
+      "Assigned to": "Gabriel",
+      "Start Date": "2024-02-04T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-02-29T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Customer Svc",
+      "Task Name": "Service Improvement",
+      "Assigned to": "Hannah",
+      "Start Date": "2024-02-01T00:00:00",
+      "Days Required": 22,
+      "End Date": "2024-02-23T00:00:00",
+      "Progress": 1.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Customer Svc",
+      "Task Name": "Ticket Resolution",
+      "Assigned to": "Ian",
+      "Start Date": "2024-02-24T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-03-20T00:00:00",
+      "Progress": 1.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Customer Svc",
+      "Task Name": "Customer Feedback",
+      "Assigned to": "Julia",
+      "Start Date": "2024-03-21T00:00:00",
+      "Days Required": 30,
+      "End Date": "2024-04-20T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Financial",
+      "Task Name": "Budget Analysis",
+      "Assigned to": "Kevin",
+      "Start Date": "2024-02-02T00:00:00",
+      "Days Required": 22,
+      "End Date": "2024-02-24T00:00:00",
+      "Progress": 0.1
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Financial",
+      "Task Name": "Financial Reporting",
+      "Assigned to": "Mark",
+      "Start Date": "2024-02-13T00:00:00",
+      "Days Required": 21,
+      "End Date": "2024-02-09T00:00:00",
+      "Progress": 0.78
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Financial",
+      "Task Name": "Investment Planning",
+      "Assigned to": "Mark",
+      "Start Date": "2024-03-19T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-04-13T00:00:00",
+      "Progress": 1.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Research",
+      "Task Name": "Market Trends Analysis",
+      "Assigned to": "Nathan",
+      "Start Date": "2024-01-02T00:00:00",
+      "Days Required": 23,
+      "End Date": "2024-01-25T00:00:00",
+      "Progress": 0.5
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Research",
+      "Task Name": "Data Collection",
+      "Assigned to": "Olivia",
+      "Start Date": "2024-01-26T00:00:00",
+      "Days Required": 32,
+      "End Date": "2024-02-27T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Research",
+      "Task Name": "Research Paper Writing",
+      "Assigned to": "Peter",
+      "Start Date": "2024-02-28T00:00:00",
+      "Days Required": 27,
+      "End Date": "2024-03-26T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Development",
+      "Task Name": "Software Development",
+      "Assigned to": "Quinn",
+      "Start Date": "2024-01-02T00:00:00",
+      "Days Required": 36,
+      "End Date": "2024-02-07T00:00:00",
+      "Progress": 1.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Development",
+      "Task Name": "Feature Enhancement",
+      "Assigned to": "Rachel",
+      "Start Date": "2024-02-08T00:00:00",
+      "Days Required": 34,
+      "End Date": "2024-03-13T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Development",
+      "Task Name": "Code Review",
+      "Assigned to": "Sam",
+      "Start Date": "2024-03-14T00:00:00",
+      "Days Required": 30,
+      "End Date": "2024-04-13T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Production",
+      "Task Name": "Manufacturing",
+      "Assigned to": "Tim",
+      "Start Date": "2024-01-03T00:00:00",
+      "Days Required": 47,
+      "End Date": "2024-02-19T00:00:00",
+      "Progress": 0.3
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Production",
+      "Task Name": "Quality Control",
+      "Assigned to": "Ursula",
+      "Start Date": "2024-02-17T00:00:00",
+      "Days Required": 27,
+      "End Date": "2024-03-15T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Production",
+      "Task Name": "Packaging Design",
+      "Assigned to": "Victor",
+      "Start Date": "2024-03-14T00:00:00",
+      "Days Required": 22,
+      "End Date": "2024-04-05T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Sales",
+      "Task Name": "Lead Generation",
+      "Assigned to": "Wendy",
+      "Start Date": "2024-01-03T00:00:00",
+      "Days Required": 60,
+      "End Date": "2024-03-03T00:00:00",
+      "Progress": 0.7
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Sales",
+      "Task Name": "Client Meetings",
+      "Assigned to": "Xavier",
+      "Start Date": "2024-01-06T00:00:00",
+      "Days Required": 20,
+      "End Date": "2024-01-26T00:00:00",
+      "Progress": 0.78
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Sales",
+      "Task Name": "Contract Negotiation",
+      "Assigned to": "Yvette",
+      "Start Date": "2024-02-03T00:00:00",
+      "Days Required": 35,
+      "End Date": "2024-03-09T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Support",
+      "Task Name": "Technical Support",
+      "Assigned to": "Zoe",
+      "Start Date": "2024-01-01T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-01-26T00:00:00",
+      "Progress": 1.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Support",
+      "Task Name": "Bug Fixes",
+      "Assigned to": "Aaron",
+      "Start Date": "2024-01-27T00:00:00",
+      "Days Required": 31,
+      "End Date": "2024-02-27T00:00:00",
+      "Progress": 1.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Support",
+      "Task Name": "Software Updates",
+      "Assigned to": "Bella",
+      "Start Date": "2024-03-02T00:00:00",
+      "Days Required": 22,
+      "End Date": "2024-03-24T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Operations",
+      "Task Name": "Process Optimization",
+      "Assigned to": "Calvin",
+      "Start Date": "2024-01-03T00:00:00",
+      "Days Required": 30,
+      "End Date": "2024-02-02T00:00:00",
+      "Progress": 0.4
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Operations",
+      "Task Name": "Inventory Management",
+      "Assigned to": "Diane",
+      "Start Date": "2024-02-03T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-02-28T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Operations",
+      "Task Name": "Facility Maintenance",
+      "Assigned to": "Edward",
+      "Start Date": "2024-02-29T00:00:00",
+      "Days Required": 20,
+      "End Date": "2024-03-20T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Consulting",
+      "Task Name": "Strategic Planning",
+      "Assigned to": "Fiona",
+      "Start Date": "2024-01-02T00:00:00",
+      "Days Required": 35,
+      "End Date": "2024-02-06T00:00:00",
+      "Progress": 0.6
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Consulting",
+      "Task Name": "Market Expansion",
+      "Assigned to": "Gary",
+      "Start Date": "2024-02-02T00:00:00",
+      "Days Required": 32,
+      "End Date": "2024-03-05T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Consulting",
+      "Task Name": "Client Advisory",
+      "Assigned to": "Helen",
+      "Start Date": "2024-03-06T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-03-31T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Training",
+      "Task Name": "Employee Training",
+      "Assigned to": "Isaac",
+      "Start Date": "2024-01-04T00:00:00",
+      "Days Required": 27,
+      "End Date": "2024-01-31T00:00:00",
+      "Progress": 0.8
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Training",
+      "Task Name": "Certification Programs",
+      "Assigned to": "Jane",
+      "Start Date": "2024-01-28T00:00:00",
+      "Days Required": 30,
+      "End Date": "2024-02-27T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Training",
+      "Task Name": "Skill Development",
+      "Assigned to": "Kyle",
+      "Start Date": "2024-02-28T00:00:00",
+      "Days Required": 22,
+      "End Date": "2024-03-21T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Events",
+      "Task Name": "Event Planning",
+      "Assigned to": "Laura",
+      "Start Date": "2024-01-03T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-01-28T00:00:00",
+      "Progress": 0.3
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Events",
+      "Task Name": "Conference Management",
+      "Assigned to": "Mike",
+      "Start Date": "2024-02-03T00:00:00",
+      "Days Required": 20,
+      "End Date": "2024-02-23T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Events",
+      "Task Name": "Sponsorship Coordinatio",
+      "Assigned to": "n Nancy",
+      "Start Date": "2024-02-24T00:00:00",
+      "Days Required": 35,
+      "End Date": "2024-03-30T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Logistics",
+      "Task Name": "Supply Chain Management",
+      "Assigned to": "Oscar",
+      "Start Date": "2024-01-03T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-01-28T00:00:00",
+      "Progress": 0.5
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Logistics",
+      "Task Name": "Transportation Planning",
+      "Assigned to": "Patricia",
+      "Start Date": "2024-01-29T00:00:00",
+      "Days Required": 30,
+      "End Date": "2024-02-28T00:00:00",
+      "Progress": 1.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Logistics",
+      "Task Name": "Inventory Optimization",
+      "Assigned to": "Quentin",
+      "Start Date": "2024-03-29T00:00:00",
+      "Days Required": 20,
+      "End Date": "2024-04-18T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Engineering",
+      "Task Name": "Product Design",
+      "Assigned to": "Rachel",
+      "Start Date": "2024-01-02T00:00:00",
+      "Days Required": 25,
+      "End Date": "2024-01-27T00:00:00",
+      "Progress": 0.2
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Engineering",
+      "Task Name": "System Integration",
+      "Assigned to": "Sam",
+      "Start Date": "2024-02-02T00:00:00",
+      "Days Required": 22,
+      "End Date": "2024-02-24T00:00:00",
+      "Progress": 0.0
+    },
+    {
+      "Unnamed: 0": null,
+      "Project Name": "Engineering",
+      "Task Name": "Prototype Testing",
+      "Assigned to": "Tom",
+      "Start Date": "2024-02-23T00:00:00",
+      "Days Required": 27,
+      "End Date": "2024-03-21T00:00:00",
+      "Progress": 1.0
+    }
+  ],
+  "metadata": {
+    "current_shape": [
+      47,
+      8
+    ],
+    "previous_shape": [
+      46,
+      8
+    ],
+    "comparison_method": "index_based"
+  },
+  "file_name": "Project-Management-Sample-Data.xlsx"
+}

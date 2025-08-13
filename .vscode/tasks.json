@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Excel Change Detection Agent",
+			"type": "shell",
+			"command": "\"C:/Users/ArchanaV/L&G/.venv/Scripts/python.exe\"",
+			"args": [
+				"main.py"
+			],
+			"group": "build",
+			"problemMatcher": [],
+			"isBackground": false
+		}
+	]
+}
